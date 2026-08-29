@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal climático com previsão atual, horária e próximos dias.">
+  <meta name="theme-color" content="#0b5cab">
+  <title>PortalClima — Previsão do tempo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">☁</span><span>Portal<span>Clima</span></span></div>
+    <div class="top-actions"><button id="unitToggle" class="icon-btn" title="Alternar unidade">°C</button><button id="themeToggle" class="icon-btn" title="Alternar tema">☾</button></div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">PREVISÃO DO TEMPO</span>
+        <h1>Como está o tempo<br>na sua cidade?</h1>
+        <p>Consulte condições atuais, previsão por hora e os próximos dias.</p>
+      </div>
+      <form id="searchForm" class="search-box">
+        <input id="cityInput" type="search" autocomplete="off" placeholder="Digite uma cidade..." aria-label="Cidade">
+        <button type="submit">Buscar</button>
+      </form>
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="location-row"><div><h2 id="locationName">—</h2><p id="locationMeta">—</p></div><button id="locateBtn" class="outline-btn">⌖ Usar minha localização</button></div>
+
+      <div class="grid main-grid">
+        <article class="card current-card">
+          <div class="card-head"><span>Agora</span><span id="updatedAt">—</span></div>
+          <div class="current-main"><div id="currentIcon" class="weather-icon">☀️</div><div><div id="currentTemp" class="temperature">—°</div><div id="currentCondition" class="condition">—</div></div></div>
+          <div class="metrics"><div><span>Sensação</span><strong id="feelsLike">—</strong></div><div><span>Umidade</span><strong id="humidity">—</strong></div><div><span>Vento</span><strong id="wind">—</strong></div><div><span>Pressão</span><strong id="pressure">—</strong></div></div>
+        </article>
+
+        <article class="card highlights"><div class="card-head"><span>Destaques</span><span>Hoje</span></div><div class="highlight-grid"><div class="highlight"><span>🌅 Nascer do sol</span><strong id="sunrise">—</strong></div><div class="highlight"><span>🌇 Pôr do sol</span><strong id="sunset">—</strong></div><div class="highlight"><span>🌧 Precipitação</span><strong id="rain">—</strong></div><div class="highlight"><span>💧 Ponto de orvalho</span><strong id="dewpoint">—</strong></div></div></article>
+      </div>
+
+      <article class="card"><div class="section-title"><div><span class="eyebrow">PRÓXIMAS HORAS</span><h3>Previsão horária</h3></div></div><div id="hourly" class="hourly"></div></article>
+      <article class="card"><div class="section-title"><div><span class="eyebrow">7 DIAS</span><h3>Previsão estendida</h3></div></div><div id="daily" class="daily"></div></article>
+    </section>
+  </main>
+
+  <footer><span>PortalClima V1</span><span>Dados meteorológicos via Open-Meteo</span></footer>
+  <script src="js/weather.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
