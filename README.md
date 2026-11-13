@@ -7,6 +7,8 @@
 [![Stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JavaScript-yellow)](#tecnologias)
 [![Deploy](https://img.shields.io/badge/deploy-GitHub%20Pages-black)](#deploy)
 
+---
+
 ## Sobre o projeto
 
 O **PortalClima** é uma aplicação web de previsão meteorológica desenvolvida para transformar dados climáticos em uma experiência de consulta simples, responsiva e visualmente orientada.
