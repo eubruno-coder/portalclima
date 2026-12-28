@@ -9,6 +9,22 @@
 
 ---
 
+## Navegação
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Funcionalidades atuais](#funcionalidades-atuais)
+- [Tecnologias](#tecnologias)
+- [Arquitetura atual](#arquitetura-atual)
+- [Fluxo da aplicação](#fluxo-da-aplicacao)
+- [Deploy](#deploy)
+- [Roadmap](#roadmap)
+- [Fonte dos dados](#fonte-dos-dados)
+- [Privacidade](#privacidade)
+- [Status](#status)
+- [Licenciamento](#licenciamento)
+
+---
+
 ## Sobre o projeto
 
 O **PortalClima** é uma aplicação web de previsão meteorológica desenvolvida para transformar dados climáticos em uma experiência de consulta simples, responsiva e visualmente orientada.
