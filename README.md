@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="PORTALCLIMA — WEATHER DATA · WEB EXPERIENCE" width="100%"></p>
+
 # 🌦️ PortalClima
 
 > Portal web de previsão do tempo com foco em experiência visual, consulta rápida e evolução para um produto climático completo.
@@ -23,7 +25,31 @@
 - [Status](#status)
 - [Licenciamento](#licenciamento)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Demonstração
+
+A aplicação é preparada para publicação no GitHub Pages. O front-end consulta a Open-Meteo diretamente; não há backend próprio na V1.
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart LR
+  U["Usuário"] --> Q{"Entrada"}
+  Q -->|Busca por cidade| GEO["Geocodificação"]
+  Q -->|Permissão do navegador| LOC["Geolocalização"]
+  GEO --> API["Open-Meteo"]
+  LOC --> API
+  API --> DATA["Dados atuais e previsões"]
+  DATA --> UI["Dashboard responsivo"]
+  DATA --> SCENE["Cenário visual climático"]
+```
+
+---
+
 
 ## Sobre o projeto
 
